@@ -1,10 +1,10 @@
 {
  "jeu": {
-  "fichier": "jeu_2.pck",
-  "sha": "f809f049170ddc425efd0c8dfbef12bf7c993baffdff543b15d1ccf11da64e5e",
-  "taille": 9663292,
-  "build": 2,
-  "version": "1.2.0"
+  "fichier": "jeu_3.pck",
+  "sha": "30ac1c2568ce70a5297a26fff7a1e7ea5a9dea1034f41f76ddd4f433338491b2",
+  "taille": 25860828,
+  "build": 3,
+  "version": "1.3.0"
  },
  "lanceur": {
   "fichier": "EncoreAtelier.zip",
@@ -30,6 +30,20 @@
   }
  ],
  "nouveautes": [
+  {
+   "version": "1.3.0",
+   "lignes": [
+    "Cinq vestiges dorment dans la vallée : une écluse, une serre, un carillon, un phare et un planétaire. Répare-les, amène-leur un arbre qui tourne, et chacun t'offre un avantage pour toujours.",
+    "Des habitants avec un nom et des envies : ouvre le tableau avec O, choisis tes commandes, gagne leur amitié. Cinq genres de commandes, de la livraison à la démonstration de force.",
+    "Un marché vivant : vendre trop du même produit fait baisser son prix, et la ville recherche un produit différent de temps en temps.",
+    "Dix-huit savoirs à apprendre avec U : tapis plus rapides, dents taillées, planeur, grappin, primes…",
+    "Le grappin (C) te tire vers ce que tu vises, et le planeur te porte quand tu gardes Espace.",
+    "Foires, grands vents et canicules viennent changer tes plans.",
+    "Tout le décor et les machines sont refaits, avec de nouveaux effets de lumière.",
+    "Cinq nouveaux buts au carnet.",
+    "F10 ouvre le menu de l'hôte : pièces, savoirs, paliers, vestiges, heure, événements, construction gratuite. Les invités n'y ont pas accès."
+   ]
+  },
   {
    "version": "1.2.0",
    "lignes": [
