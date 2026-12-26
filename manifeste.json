@@ -1,0 +1,49 @@
+{
+ "jeu": {
+  "fichier": "jeu_1.pck",
+  "sha": "2e70f0850d54a5d29ee9f269fbf35c6546405aba4afe44592859fef1bff6a069",
+  "taille": 9608320,
+  "build": 1,
+  "version": "1.1.0"
+ },
+ "lanceur": {
+  "fichier": "EncoreAtelier.zip",
+  "sha": "8e5e072c90284a4f9f5e04953103e48d9caf5602e6cc0df23d68a392bbead660",
+  "taille": 34960322,
+  "build": 1
+ },
+ "voisins": [
+  {
+   "fichier": "steam_api64.dll",
+   "sha": "e082bf5c9f881c822b1540a76b74f9d15e18019a73ebd206a559595badcb7f65",
+   "taille": 319584
+  },
+  {
+   "fichier": "steamlite.windows.template_release.x86_64.dll",
+   "sha": "a684e511d0b3cf92a93107966bc40852a35d4fc0f8bff6cd7e9c7220f89e607d",
+   "taille": 673792
+  },
+  {
+   "fichier": "steam_appid.txt",
+   "sha": "66c342932aa7c18f7bf1fa212aa011069fc2e50e0c7e9e4c73fcaa6851854c47",
+   "taille": 4
+  }
+ ],
+ "nouveautes": [
+  {
+   "version": "1.1.0",
+   "lignes": [
+    "Commandes de la ville : elle réclame un produit précis. Livre-le à temps pour une prime et de nouveaux habitants.",
+    "La pluie : les cultures poussent plus vite, les roues à eau donnent un quart de couple en plus et l'air se nettoie.",
+    "Un décor plus léger : ce qui est derrière toi n'est plus dessiné.",
+    "Un launcher qui installe les mises à jour tout seul."
+   ]
+  },
+  {
+   "version": "1.0.0",
+   "lignes": [
+    "Première version Windows : 69 pièces, 30 recettes, trains, dirigeables et parties jusqu'à six."
+   ]
+  }
+ ]
+}
