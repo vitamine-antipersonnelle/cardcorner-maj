@@ -1,10 +1,10 @@
 {
  "jeu": {
-  "fichier": "jeu_1.pck",
-  "sha": "2e70f0850d54a5d29ee9f269fbf35c6546405aba4afe44592859fef1bff6a069",
-  "taille": 9608320,
-  "build": 1,
-  "version": "1.1.0"
+  "fichier": "jeu_2.pck",
+  "sha": "f809f049170ddc425efd0c8dfbef12bf7c993baffdff543b15d1ccf11da64e5e",
+  "taille": 9663292,
+  "build": 2,
+  "version": "1.2.0"
  },
  "lanceur": {
   "fichier": "EncoreAtelier.zip",
@@ -30,6 +30,16 @@
   }
  ],
  "nouveautes": [
+  {
+   "version": "1.2.0",
+   "lignes": [
+    "La grille se coupe avec K : pose tes machines où tu veux, à l'angle et à la pente que tu veux. Ctrl + molette tourne, avec Maj la machine penche.",
+    "Joint de cardan : relie deux axes qui ne sont pas alignés, jusqu'à 50° par joint. Un joint seul tourne par à-coups, deux joints au même angle se compensent.",
+    "Arbres inclinés : clique un bout d'axe, puis un endroit vide, et l'arbre part de biais.",
+    "Chaînes longues : L relie deux pignons à chaîne éloignés, jusqu'à quatorze cases.",
+    "Les pièces se raccordent vraiment : tenons, équerres, brides et bagues comblent les vides, et la bulle dit par quoi chaque pièce tient."
+   ]
+  },
   {
    "version": "1.1.0",
    "lignes": [
