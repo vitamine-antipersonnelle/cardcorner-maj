@@ -1,10 +1,10 @@
 {
  "jeu": {
-  "fichier": "jeu_4.pck",
-  "sha": "87d726aa30c0b6d6f786ddb7b8deb044a38d5b674630ef958545af06bfcfcd2a",
-  "taille": 26927104,
-  "build": 4,
-  "version": "1.4.0"
+  "fichier": "jeu_5.pck",
+  "sha": "95ca0966f109b4ad792ee2b2955cc876e9c148b7ce2321d06cc8a940bdb70880",
+  "taille": 28105176,
+  "build": 5,
+  "version": "1.5.0"
  },
  "lanceur": {
   "fichier": "EncoreAtelier.zip",
@@ -30,6 +30,22 @@
   }
  ],
  "nouveautes": [
+  {
+   "version": "1.5.0",
+   "lignes": [
+    "Des chapardeurs ! Ratons, pies et gros blaireaux viennent voler ce qui passe sur tes tapis et dans tes coffres. Les vagues sont annoncées une minute avant et grossissent avec l'atelier. Elles ne commencent qu'après le guide de départ.",
+    "Rien n'est perdu : une bête touchée lâche son butin, et ce qui a été emporté t'attend dans le repaire, au nord. Va le reprendre.",
+    "Lance-pierre : main vide (touche 0), puis clic gauche.",
+    "Tourelle à ressort : il lui faut de la force et des munitions. Planches, tôle, noyaux, confiture qui colle…",
+    "Canon à eau : branche-le à une pompe, il repousse les bêtes et leur fait lâcher prise.",
+    "Piège à filet, dalle de goudron, palissade et portillon, épouvantail contre les pies, coffre leurre.",
+    "Vigie : elle sonne l'alerte et envoie un signal à tes lampes et à tes embrayages.",
+    "Capot de tapis : plus personne n'y chaparde.",
+    "Quatre savoirs de défense, deux tutoriels (touche I) et deux buts dans le carnet.",
+    "L'hôte peut couper les chapardeurs ou lancer une vague avec F10.",
+    "Rendu de secours (vieilles cartes graphiques) : la rivière n'est plus grise."
+   ]
+  },
   {
    "version": "1.4.0",
    "lignes": [
