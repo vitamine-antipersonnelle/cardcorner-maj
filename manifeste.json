@@ -1,10 +1,10 @@
 {
  "jeu": {
-  "fichier": "jeu_5.pck",
-  "sha": "95ca0966f109b4ad792ee2b2955cc876e9c148b7ce2321d06cc8a940bdb70880",
-  "taille": 28105176,
-  "build": 5,
-  "version": "1.5.0"
+  "fichier": "jeu_6.pck",
+  "sha": "8e324167f38840d521cea44a122f821c6d17fa904378ab55510a142b5f83a558",
+  "taille": 29562584,
+  "build": 6,
+  "version": "1.6.0"
  },
  "lanceur": {
   "fichier": "EncoreAtelier.zip",
@@ -30,6 +30,20 @@
   }
  ],
  "nouveautes": [
+  {
+   "version": "1.6.0",
+   "lignes": [
+    "Étals : les habitants viennent à pied acheter ce que tu y mets, plus cher qu'au marché. Tu choisis les prix et la couleur de la toile.",
+    "Casiers d'assemblage : colle-les pour dessiner une forme, et chaque forme fabrique un objet. Chaise, panier garni, bicyclette, pendule, pièce montée, petit moteur. Les formes sont dans l'onglet Plans.",
+    "Volant d'inertie : il garde la force en trop et fait tourner l'atelier quand la source s'arrête.",
+    "Rouleau paveur : sur un chariot ou un pivot, il pave le chemin tout seul. On marche une fois et demie plus vite sur les pavés, les clients aussi.",
+    "Quai d'échange : il vide ou remplit les coffres d'une machine qui passe devant.",
+    "Élévateur à godets, vanne pour les tuyaux, veilleur de stock qui envoie un signal quand un coffre se vide.",
+    "De quoi bâtir : mur à colombages, fenêtre, toit, porte, échelle. E choisit parmi dix couleurs, et peut peindre tout le mur d'un coup.",
+    "Onglet Registre : ce que tu fabriques et vends par minute, et la liste des machines qui attendent, avec un bouton pour te montrer où elles sont.",
+    "Trois tutoriels, quatre buts de carnet, deux savoirs et six commandes de plus."
+   ]
+  },
   {
    "version": "1.5.0",
    "lignes": [
@@ -95,12 +109,6 @@
     "La pluie : les cultures poussent plus vite, les roues à eau donnent un quart de couple en plus et l'air se nettoie.",
     "Un décor plus léger : ce qui est derrière toi n'est plus dessiné.",
     "Un launcher qui installe les mises à jour tout seul."
-   ]
-  },
-  {
-   "version": "1.0.0",
-   "lignes": [
-    "Première version Windows : 69 pièces, 30 recettes, trains, dirigeables et parties jusqu'à six."
    ]
   }
  ]
