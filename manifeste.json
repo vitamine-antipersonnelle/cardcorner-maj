@@ -1,10 +1,10 @@
 {
  "jeu": {
-  "fichier": "jeu_6.pck",
-  "sha": "8e324167f38840d521cea44a122f821c6d17fa904378ab55510a142b5f83a558",
-  "taille": 29562584,
-  "build": 6,
-  "version": "1.6.0"
+  "fichier": "jeu_7.pck",
+  "sha": "527b040824fc08a7a7e5985d964576e997a558b32e2796fb7b6cde0902c89022",
+  "taille": 37146832,
+  "build": 7,
+  "version": "1.7.0"
  },
  "lanceur": {
   "fichier": "EncoreAtelier.zip",
@@ -30,6 +30,24 @@
   }
  ],
  "nouveautes": [
+  {
+   "version": "1.7.0",
+   "lignes": [
+    "Le village grandit : dans l'onglet Village, choisis un chantier. Ce que tu vends au marché sert aussi à le construire. Sept bâtiments, chacun change quelque chose pour toi : meilleurs prix, plus de clients, un point de savoir par jour…",
+    "La grande horloge : le grand projet de la vallée, en six étapes. La dernière demande toute la force de ton atelier.",
+    "Les habitants ont leur journée. Va leur parler avec E et offre-leur ce qu'ils aiment. Trois nouvelles têtes arrivent avec leurs bâtiments.",
+    "Quatre saisons de trois jours. L'été dore les blés, l'automne remplit les réserves, l'hiver gèle la rivière et endort les cultures. Une vitre au-dessus ou un feu à côté les garde au chaud.",
+    "Trains : horaires (Maj + E sur le train), aiguillages, gares qui ont un nom, benne pour le minerai, citerne pour les liquides, voiture pour les voyageurs qui paient leur billet.",
+    "Taupe de mine : à poser au bord de la vallée. Elle creuse sa galerie et rapporte du minerai, et du cristal tout au fond.",
+    "Plans à partager : onglet Plans, garde une machine, copie son code et envoie-le à un ami.",
+    "Onze meubles. Dors dans un lit pour passer la nuit : bien installé, tu cours plus vite le lendemain.",
+    "Sons propres à chaque machine, et une musique qui s'étoffe quand l'atelier grandit.",
+    "Mode photo : F2. Caméra libre, heure, saison, pluie ou neige, flou. Les images vont dans ton dossier Images.",
+    "Quatre tutoriels et quatre buts de carnet de plus. L'hôte peut choisir la saison avec F10.",
+    "Un train qui fait demi-tour ne saute plus de quelques cases.",
+    "Les anciennes parties continuent là où elles en étaient, au premier jour du printemps."
+   ]
+  },
   {
    "version": "1.6.0",
    "lignes": [
@@ -100,15 +118,6 @@
     "Arbres inclinés : clique un bout d'axe, puis un endroit vide, et l'arbre part de biais.",
     "Chaînes longues : L relie deux pignons à chaîne éloignés, jusqu'à quatorze cases.",
     "Les pièces se raccordent vraiment : tenons, équerres, brides et bagues comblent les vides, et la bulle dit par quoi chaque pièce tient."
-   ]
-  },
-  {
-   "version": "1.1.0",
-   "lignes": [
-    "Commandes de la ville : elle réclame un produit précis. Livre-le à temps pour une prime et de nouveaux habitants.",
-    "La pluie : les cultures poussent plus vite, les roues à eau donnent un quart de couple en plus et l'air se nettoie.",
-    "Un décor plus léger : ce qui est derrière toi n'est plus dessiné.",
-    "Un launcher qui installe les mises à jour tout seul."
    ]
   }
  ]
